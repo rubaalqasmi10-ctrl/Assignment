@@ -1,0 +1,11 @@
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.csproj.AssemblyReference.cache
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.FrmRegistration.resources
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.Properties.Resources.resources
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.csproj.GenerateResource.cache
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.csproj.CoreCompileInputs.cache
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\bin\Debug\SecureLoginForm.exe.config
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\bin\Debug\SecureLoginForm.exe
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\bin\Debug\SecureLoginForm.pdb
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.exe
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.pdb
+C:\Users\Elite\Documents\مستوى ثالث\C#\ass\SecureLoginForm\SecureLoginForm\obj\Debug\SecureLoginForm.exe.config
